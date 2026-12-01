@@ -61,9 +61,11 @@
         <h3>SentimentFlow</h3>
         <p>A stock signal engine. It reads financial news and Reddit, scores the sentiment of every mention, and combines it with price technicals and fundamentals into short- and long-term buy, hold and sell signals for 20 tickers.</p>
         <p>Python and Flask on Render, with portfolio holdings and the daily sentiment history kept in Postgres so a backtest can compare the signals against the S&amp;P 500.</p>
-        <p class="stack">Python, Flask, VADER, FinBERT, yfinance, Postgres</p>
+        <p>A paper-trading bot puts the signals to work: every weekday after the close it trades a simulated $10,000 account, skips companies about to report earnings, and tracks its return, before and after tax, against simply holding the S&amp;P 500.</p>
+        <p class="stack">Python, Flask, VADER, FinBERT, yfinance, Postgres, GitHub Actions</p>
         <p class="links">
           <a href="https://sentimentflow.onrender.com" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#icon-open"/></svg>Open live app</a>
+          <a href="https://sentimentflow.onrender.com/#paper" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#icon-open"/></svg>See the trading bot</a>
           <a href="https://github.com/OfficialShauryaKumar/sentimentFlow" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#icon-github"/></svg>View code</a>
         </p>
       </div>
